@@ -16,5 +16,6 @@ Die Schüler entwickeln die Distanzformel.
 
 Mittels Programmierung steuern wir den Sensor. Via Code senden wir einen IR Lichtblitz für 10 Mikrosekunden aus. Danach wartet der Code, bis das Echo als eingehender Puls empfangen wird.
 `    digitalWrite(triggerPin, HIGH);
+
     delayMicroseconds(10);
     digitalWrite(triggerPin, LOW);`
