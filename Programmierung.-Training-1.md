@@ -1,0 +1,1 @@
+Wenn du etwas programmieren üben willst: [Training 1: Spiel mit Code](https://github.com/kantonsschule-glarus/makerspace-1718/wiki/Training-1:-Spiel-mit-Code)
