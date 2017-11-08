@@ -1,0 +1,5 @@
+Mit dem Scribbler haben wir erste Grundbestandteile der Robotik (Mechanik und Elektrik) kennen gelernt und einen funktionierenden Roboter gebaut aus Karton. Weiter haben wir im Grundbestandteil Elektronik ein [Mikrochip fertig gelötet](https://docs.google.com/document/d/1mVke22s8nTuGnYfihMXAtcwBSusgprdPJA-sr_AQ6IQ/edit?usp=sharing).
+
+Im dritten Makerspace Robotik haben wir den ersten Kontakt mit dem weiteren Grundbestandteil Programmierung erhalten und gesehen, wie eine Programmiersprache ausschaut (Text), wie man die bearbeitet (Entwicklungsumgebung, IDE) und auf einen Mikrocontroller (Arduino) überträgt.
+
+Wir lernen den ersten Grundsatz im _Computational Thinking_ kennen: Divide and Conquer (Teile und Herrsche). Wir teilen ein komplexes Problem auf in kleinere einfache Probleme - lösen diese kleineren Probleme und fügen alle Lösungen wieder zu einer Gesamtlösung zusammen.
