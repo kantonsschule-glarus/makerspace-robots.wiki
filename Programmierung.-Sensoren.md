@@ -19,5 +19,13 @@ Mittels Programmierung steuern wir den Sensor. Via Code senden wir einen IR Lich
 	digitalWrite(triggerPin, HIGH);
 	delayMicroseconds(10);
 	digitalWrite(triggerPin, LOW);
+	long t = pulseIn(echoPin, HIGH);
 
-A
+Die Dauer t entspricht nun der Dauer, zwischen Blitz und Echo.
+
+> 
+
+```math
+    d = 343.2 m/s * t s
+    varphi = int_0^10 x^2 dx
+    ```
