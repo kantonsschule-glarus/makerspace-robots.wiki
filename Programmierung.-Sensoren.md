@@ -6,7 +6,7 @@ Einige Schüler entwickeln zusammen die algebraische Formel, um anhand der Licht
 
 >  d = (c * t) / 2
 
-Den IR Sensor setzen wir ein für den Nachbereich um den Roboter zur Detektion von Hindernissen.
+Den IR Sensor setzen wir ein für den Nahbereich um den Roboter zur Detektion von Hindernissen.
 
 ## Ultraschall Sensor
 Ditto IR Sensor. Schallwellen anstelle Lichtwellen. Wir sprechen über die Longitudinalwelle (Schall) und ihre Verbreitung.
