@@ -7,6 +7,8 @@ Die Konstruktion ist jedem Schüler frei gestellt. Material ist Holz, Karton, He
 Grundsätzliches Antriebsprinzip wird der Differenzal-Antrieb sein. Das ist ein Motor links und ein Motor rechts.
 Gesteuert wird der Roboter mit unterschiedlichen Rotations-Geschwindigkeiten der einzelnen Motoren bzw. Räder.
 
+Der Schwerpunkt vom Roboter soll möglichst tief sein.
+
 ## Idee
 Jeder Schüler zeichnet eine Roboter Skizze auf ein A4. Die Ideen werden auf der Wandtafel aufgehängt und kurz diskutiert.
 
