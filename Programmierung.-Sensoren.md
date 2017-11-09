@@ -24,3 +24,6 @@ Mittels Programmierung steuern wir den Sensor. Via Code senden wir einen IR Lich
 Die Dauer t entspricht nun der Dauer, zwischen Blitz und Echo.
 
 ![A](https://latex.codecogs.com/gif.latex?distance%20%3D%20%5Cfrac%7B343.2%5Cfrac%7Bm%7D%7Bs%7D%20*%20t%20s%7D%7B2%7D)
+
+## SI Einheiten
+Damit wir die Formeln der Physik verwenden können, müssen wir die Sensorwerte auf SI Einheiten kalibrieren. Wir kalibrieren den IR Sensor mit einem Massstab. Dazu ermitteln wir für bestimmte Hindernis-Distanzen in Meter den Sensor-Output und zeichnen die Werte in einem y(x) Diagramm bzw. DistanzInMeter(Sensor-Output) auf die Wandtafel. Es zeigt sich, dass der Sensor nicht linear ist.
