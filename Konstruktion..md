@@ -13,4 +13,7 @@ Jeder Schüler zeichnet eine Roboter Skizze auf ein A4. Die Ideen werden auf der
 ## Zeichnen der Ansichten
 Wir lernen die Ansichten kennen. Aufsicht, Ansicht etc. 
 Auf der Wandtafel ist nun jeweils ein Aufsicht/Seitenansicht/Frontansicht Modell zu sehen.
-Die Masse L und R werden definiert. L ist der Radstand, die Distanz zwischen dem linken und rechten Rad. R ist der Radius vom Rad. Diese Masse sind relevant für den Steuerungs-Kinematik.
+
+## Definieren der Masse
+Die Masse **L** und **R** werden definiert. **L** ist der Radstand, die Distanz zwischen dem linken und rechten Rad. **R** ist der Radius vom Rad. Diese Masse sind relevant für den Steuerungs-Kinematik.
+Wir verwenden die SI Einheit Meter **m**.
