@@ -30,7 +30,7 @@ Im Lehrbuch gibt es die Formel vom Differenzial-Antrieb.
 
 ![](https://latex.codecogs.com/gif.latex?%5Cdot%7B%5Cphi%7D%20%3D%20%5Cfrac%7BR%7D%7BL%7D%28v_r%20-%20v_l%29)
 
-## Resultierende Antriebsformel
+## Resultierende Antriebsformel (mathematisch)
 Da ![](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D), ![](https://latex.codecogs.com/gif.latex?%5Cdot%7By%7D) und ![](https://latex.codecogs.com/gif.latex?%5Cdot%7B%5Cphi%7D) aus dem Antriebsmodell und der Kinematik-Formeln das gleiche bedeuten, werden die Formeln nun gleich gesetzt.
 
 ![](https://latex.codecogs.com/gif.latex?v%20%3D%20%5Cfrac%7BR%7D%7B2%7D%28v_r%20&plus;%20v_l%29%20%5CRightarrow%20%5Cfrac%7B2v%7D%7BR%7D%20%3D%20v_r%20&plus;%20v_l)
@@ -43,7 +43,7 @@ Damit erhalten wir die Geschwindigkeiten für den Motor links ![](https://latex.
 
 ![](https://latex.codecogs.com/gif.latex?v_l%20%3D%20%5Cfrac%7B2v%20-%20%5Comega%20L%7D%7B2R%7D)
 
-Diese Formel kann mit C++ umgesetzt werden.
+## Resultierende Antriebsformel (als Programm-Code)
 
 	velocityLeftMotor = (2.0 * velocity - omega * L)/(2.0 * R);
 	velocityRightMotor = (2.0 * velocity + omega * L)/(2.0 * R);
