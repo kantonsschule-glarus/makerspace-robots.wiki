@@ -34,7 +34,7 @@ Da ![](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D), ![](https://latex.co
 
 ![](https://latex.codecogs.com/gif.latex?%5Comega%20%3D%20%5Cfrac%7BR%7D%7BL%7D%28v_r%20-%20v_l%29%20%5CRightarrow%20%5Cfrac%7B%5Comega%20L%7D%7BR%7D%20%3D%20v_r%20-%20v_l)
 
-Damit erhalten wir die Geschwindigkeiten für den Motor links und rechts.
+Damit erhalten wir die Geschwindigkeiten für den Motor links ![](https://latex.codecogs.com/gif.latex?v_l) und rechts ![](https://latex.codecogs.com/gif.latex?v_r).
 
 ![](https://latex.codecogs.com/gif.latex?v_r%20%3D%20%5Cfrac%7B2v%20&plus;%20%5Comega%20L%7D%7B2R%7D)
 
