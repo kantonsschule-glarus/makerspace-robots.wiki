@@ -6,7 +6,7 @@ Die Kinematik eines Differenzal-Antrieb Roboters kann folgendermassen beschriebe
 Ausformuliert bedeutet das: Der Positionsunterschied ![A](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D) vom fahrenden Roboter ist **u**. Beispiel: wenn der Roboter eine Zeit t gefahren ist, dann hat er eine Distanz d zurück gelegt. Diese Distanz d ist nun der Positionsunterschied. Oben in der Formel als u definiert. (der Buchstabe d hat in der Welt von ![A](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D) eine spezielle Bedeutung, deshalb verwenden wir u).
 
 ## Antrieb via Einheitskreis
-Wenn der Roboter gerade aus fährt, sind haben beide Motoren die gleiche Geschwindigkeit. Dreht der Roboter nach links oder rechts, dann wird ein Motor schneller, der andere langsamer. Damit wir die Geschwindigkeiten links und rechts steuern können, benötigen wir ein Modell.
+Wenn der Roboter gerade aus fährt, sind haben beide Motoren die gleiche Geschwindigkeit. Dreht der Roboter nach links oder rechts, dann wird ein Motor schneller, der andere langsamer. Damit wir die Geschwindigkeiten links und rechts steuern können, benötigen wir ein Modell. Damit legen wir den Zusammenhang zwischen den beiden Motoren mathematisch fest.
 
 Auf dem Einheitskreis ist ein Punkt stets definiert durch seinen Winkel ![](https://latex.codecogs.com/gif.latex?%5Cphi). 
 Für die Kinematik ist die Positionsänderung auf einer Fläche x,y relevant.
