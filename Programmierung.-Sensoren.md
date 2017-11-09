@@ -12,7 +12,7 @@ Den IR Sensor setzen wir ein für den Nahbereich um den Roboter zur Detektion vo
 Ditto IR Sensor. Schallwellen anstelle Lichtwellen. Wir sprechen über die Longitudinalwelle (Schall) und ihre Verbreitung.
 Die Schüler entwickeln die Distanzformel.
 
-> d = (Vschall * t) / 2
+![A](https://latex.codecogs.com/gif.latex?Distanz%20%3D%20%5Cfrac%7B1%7D%7B2%7D%20*%20Schallgeschwindigkeit%20*%20%5Cfrac%7Bm%7D%7Bs%7D%20*%20Dauer%20*%20s%20%3D%20%5Cfrac%7B1%7D%7B2%7D%20*343.2*%5Cfrac%7Bm%7D%7Bs%7D%20*%20t%20*%20s)
 
 Mittels Programmierung steuern wir den Sensor. Via Code senden wir einen IR Lichtblitz für 10 Mikrosekunden aus. Danach wartet der Code, bis das Echo als eingehender Puls empfangen wird.
 
