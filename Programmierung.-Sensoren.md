@@ -23,9 +23,4 @@ Mittels Programmierung steuern wir den Sensor. Via Code senden wir einen IR Lich
 
 Die Dauer t entspricht nun der Dauer, zwischen Blitz und Echo.
 
-> 
-
-```math
-    d = 343.2 m/s * t s
-    varphi = int_0^10 x^2 dx
-    ```
+![A](https://latex.codecogs.com/gif.latex?distance%20%3D%20%5Cfrac%7B343.2%5Cfrac%7Bm%7D%7Bs%7D%20*%20t%20s%7D%7B2%7D)
