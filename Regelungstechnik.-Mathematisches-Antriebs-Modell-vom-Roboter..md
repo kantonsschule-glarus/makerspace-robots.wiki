@@ -40,6 +40,9 @@ Damit erhalten wir die Geschwindigkeiten für den Motor links ![](https://latex.
 
 ![](https://latex.codecogs.com/gif.latex?v_l%20%3D%20%5Cfrac%7B2v%20-%20%5Comega%20L%7D%7B2R%7D)
 
+Diese Formel kann mit C++ umgesetzt werden.
 
+  velocityLeftMotor = (2.0 * velocity - omega * L)/(2.0 * R);
+  velocityRightMotor = (2.0 * velocity + omega * L)/(2.0 * R);
 
 
