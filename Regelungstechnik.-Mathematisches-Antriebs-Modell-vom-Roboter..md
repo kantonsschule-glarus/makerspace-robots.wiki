@@ -9,7 +9,10 @@ Ausformuliert bedeutet das: Der Positionsunterschied ![A](https://latex.codecogs
 Wenn der Roboter gerade aus fährt, sind haben beide Motoren die gleiche Geschwindigkeit. Dreht der Roboter nach links oder rechts, dann wird ein Motor schneller, der andere langsamer. Damit wir die Geschwindigkeiten links und rechts steuern können, benötigen wir ein Modell.
 
 ![](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D%20%3D%20v%20*%20%5Ccos%20%5Cphi)
+
 ![](https://latex.codecogs.com/gif.latex?%5Cdot%7By%7D%20%3D%20v%20*%20%5Csin%20%5Cphi)
+
 ![](https://latex.codecogs.com/gif.latex?%5Cdot%7B%5Cphi%7D%20%3D%20%5Comega)
+
 
 
