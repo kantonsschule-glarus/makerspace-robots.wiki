@@ -3,4 +3,4 @@ Wir lernen das Gebiet der Regelungstechnik kennen und sehen erste Kinematik-Form
 Die Kinematik eines Differenzal-Antrieb Roboters kann folgendermassen beschrieben werden.
 ![A](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D%20%3D%20u)
 
-Ausformuliert bedeutet das: Der Positionsunterschied ![A](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D) vom fahrenden Roboter ist **u**. Beispiel: wenn der Roboter eine Zeit t gefahren ist, dann hat er eine Distanz d zurück gelegt. Diese Distanz d ist nun der Positionsunterschied.
+Ausformuliert bedeutet das: Der Positionsunterschied ![A](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D) vom fahrenden Roboter ist **u**. Beispiel: wenn der Roboter eine Zeit t gefahren ist, dann hat er eine Distanz d zurück gelegt. Diese Distanz d ist nun der Positionsunterschied. Oben in der Formel als u definiert. (der Buchstabe d hat in der Welt von ![A](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D) eine spezielle Bedeutung, deshalb verwenden wir u).
