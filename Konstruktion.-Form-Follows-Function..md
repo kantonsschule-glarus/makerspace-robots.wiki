@@ -9,6 +9,8 @@ Gesteuert wird der Roboter mit unterschiedlichen Rotations-Geschwindigkeiten der
 
 Der Schwerpunkt vom Roboter soll möglichst tief sein.
 
+![](https://raw.githubusercontent.com/kantonsschule-glarus/makerspace-1718/master/wiki/makerspace-robotik-glarus-wandtafel-3.jpg)
+
 ## Idee
 Jeder Schüler zeichnet eine Roboter Skizze auf ein A4. Die Ideen werden auf der Wandtafel aufgehängt und kurz diskutiert.
 
