@@ -17,5 +17,5 @@ Wir lernen die Ansichten kennen. Aufsicht, Ansicht etc.
 Auf der Wandtafel ist nun jeweils ein Aufsicht/Seitenansicht/Frontansicht Modell zu sehen.
 
 ## Definieren der Masse
-Die Masse **L** und **R** werden definiert. **L** ist der Radstand, die Distanz zwischen dem linken und rechten Rad. **R** ist der Radius vom Rad. Diese Masse sind relevant für die Steuerungs-Kinematik in der Regelungstechnik.
+Die Masse **L** und **R** werden definiert. **L** ist der Radstand, die Distanz zwischen dem linken und rechten Rad. **R** ist der Radius vom Rad. Diese Masse sind relevant für die [Steuerungs-Kinematik in der Regelungstechnik](https://github.com/kantonsschule-glarus/makerspace-robots/wiki/Regelungstechnik.-Antriebs-Modell-vom-Roboter.).
 Wir verwenden die SI Einheit Meter **m**.
