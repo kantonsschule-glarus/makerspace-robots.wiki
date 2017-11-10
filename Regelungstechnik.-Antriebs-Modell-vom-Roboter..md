@@ -49,3 +49,4 @@ Damit erhalten wir die Geschwindigkeiten für den Motor links ![](https://latex.
 	velocityRightMotor = (2.0 * velocity + omega * L)/(2.0 * R);
 
 
+![](https://raw.githubusercontent.com/kantonsschule-glarus/makerspace-1718/master/wiki/makerspace-robotik-glarus-wandtafel-4.jpg)
