@@ -10,3 +10,4 @@ Wir lernen neben bei das Thema _Computational Thinking_ kennen, bei welchem die 
 
 Verwende die Navigation rechts, um auf die entsprechenden Seiten zu gelangen ->
 
+![](https://raw.githubusercontent.com/kantonsschule-glarus/makerspace-1718/master/wiki/makerspace-robotik-glarus-wandtafel-2.jpg)
