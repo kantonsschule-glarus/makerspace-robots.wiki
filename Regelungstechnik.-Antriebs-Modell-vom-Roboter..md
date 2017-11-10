@@ -22,7 +22,7 @@ Für die Kinematik ist die Positionsänderung auf einer Fläche x,y relevant.
 ![](https://latex.codecogs.com/gif.latex?%5Cdot%7B%5Cphi%7D%20%3D%20%5Comega)
 
 ## Kinematik Formel
-Im Lehrbuch gibt es die Formel vom Differenzial-Antrieb. 
+Im Lehrbuch gibt es die Formel vom Differenzial-Antrieb. L und R sind [hier](https://github.com/kantonsschule-glarus/makerspace-robots/wiki/Konstruktion.-Form-Follows-Function.) definiert worden. L ist der Abstand der beiden Räder, R ist der Radius vom Rad.
 
 ![](https://latex.codecogs.com/gif.latex?%5Cdot%7Bx%7D%20%3D%20%5Cfrac%7BR%7D%7B2%7D%28v_r%20&plus;%20v_l%29%20%5Ccos%20%5Cphi)
 
