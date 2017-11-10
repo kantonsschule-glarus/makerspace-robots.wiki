@@ -21,3 +21,5 @@ Auf der Wandtafel ist nun jeweils ein Aufsicht/Seitenansicht/Frontansicht Modell
 ## Definieren der Masse
 Die Masse **L** und **R** werden definiert. **L** ist der Radstand, die Distanz zwischen dem linken und rechten Rad. **R** ist der Radius vom Rad. Diese Masse sind relevant für die [Steuerungs-Kinematik in der Regelungstechnik](https://github.com/kantonsschule-glarus/makerspace-robots/wiki/Regelungstechnik.-Antriebs-Modell-vom-Roboter.).
 Wir verwenden die SI Einheit Meter **m**.
+
+![](https://raw.githubusercontent.com/kantonsschule-glarus/makerspace-1718/master/wiki/makerspace-robotik-glarus-fertigung-1.jpg)
