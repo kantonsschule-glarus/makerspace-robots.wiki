@@ -6,4 +6,4 @@ Wir entwickeln Roboter, lernen etwas dazu und haben Spass. Wir eignen uns die Gr
 
 Wir lernen neben bei das Thema _Computational Thinking_ kennen, bei welchem die Methoden und Prinzipien der Computer-Wissenschaft angewandt werden.
 
-Verwende die Navigation rechts, um auf die entsprechenden Seiten zu gelangen.
+Verwende die Navigation rechts, um auf die entsprechenden Seiten zu gelangen ->
