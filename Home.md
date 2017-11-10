@@ -10,4 +10,3 @@ Wir lernen neben bei das Thema _Computational Thinking_ kennen, bei welchem die 
 
 Verwende die Navigation rechts, um auf die entsprechenden Seiten zu gelangen ->
 
-![](https://drive.google.com/file/d/0BwgGbuSJKwvNRWE4MTIwMkhieDZ6YXlCVjlOVzV0Yy1yVEZn/view?usp=sharing)
