@@ -4,7 +4,7 @@ Wir entwickeln einen Roboter, welcher sich autonom auf einer ebenen Fläche bewe
 
 Die Konstruktion ist jedem Schüler frei gestellt. Material ist Holz, Karton, Heissleim, Kunststoff (Polymorph).
 
-Grundsätzliches Antriebsprinzip wird der Differenzal-Antrieb sein. Das ist ein Motor links und ein Motor rechts.
+Grundsätzliches Antriebsprinzip wird der Differenzial-Antrieb sein. Das ist ein Motor links und ein Motor rechts.
 Gesteuert wird der Roboter mit unterschiedlichen Rotations-Geschwindigkeiten der einzelnen Motoren bzw. Räder.
 
 Der Schwerpunkt vom Roboter soll möglichst tief sein.
